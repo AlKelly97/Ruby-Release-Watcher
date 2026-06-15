@@ -14,7 +14,7 @@ A small Sinatra app for tracking projects and checking their latest releases, wi
 ## Current sources
 
 - GitHub
-- Steam (placeholder for future support)
+- Steam (placeholder for potential future support)
 - Website (basic tracking only)
 
 At the moment, release fetching is implemented for GitHub repositories.
@@ -111,11 +111,9 @@ GitHub Actions is set up to run the test suite automatically on pull requests an
 
 ## Future ideas
 
-- Mock/stub GitHub API calls in tests.
 - Improve release status display and filtering.
 - Add more source integrations.
 - Deploy the app.
-- Add stronger production configuration and logging.
 
 ## Learning goals
 
